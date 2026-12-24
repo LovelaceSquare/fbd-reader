@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+type: software
+title: "fbd-reader"
+version: "1.0"
+date-released: 2026-12-24
+authors:
+  - family-names: "Gómez-Sánchez"
+    given-names: "Adrián"
+repository-code: "https://github.com/LovelaceSquare/fbd-reader"
+license: MIT
+keywords:
+  - matlab
+  - fluorescence-lifetime
+  - flim
+  - flimbox
+  - fbd
+  - file-reader
+references:
+  - type: software
+    title: "fbdfile"
+    authors:
+      - family-names: "Gohlke"
+        given-names: "Christoph"
+    repository-code: "https://github.com/cgohlke/fbdfile"
+    license: BSD-3-Clause
+    notes: "Decoding steps adapted from this library."
